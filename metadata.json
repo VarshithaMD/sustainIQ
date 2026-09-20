@@ -1,0 +1,6 @@
+{
+  "name": "SustainIQ Bengaluru",
+  "description": "Urban Sustainability Intelligence Platform for Bengaluru with dynamic SI calculation, ward analytics, environmental health risks, green commutes, and policy scenario sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
